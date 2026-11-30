@@ -8,6 +8,7 @@
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [1096-brace-expansion-ii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1096-brace-expansion-ii) |
 | [1331-rank-transform-of-an-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1357-apply-discount-every-n-orders) |
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1386-cinema-seat-allocation](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1386-cinema-seat-allocation) |
@@ -100,6 +101,7 @@
 | [1288-remove-covered-intervals](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1288-remove-covered-intervals) |
 | [1301-number-of-paths-with-max-score](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1301-number-of-paths-with-max-score) |
 | [1331-rank-transform-of-an-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1331-rank-transform-of-an-array) |
+| [1357-apply-discount-every-n-orders](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1386-cinema-seat-allocation](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1386-cinema-seat-allocation) |
 | [1406-stone-game-iii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1406-stone-game-iii) |
@@ -538,4 +540,8 @@
 |  |
 | ------- |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3841-palindromic-path-queries-in-a-tree) |
+## Design
+|  |
+| ------- |
+| [1357-apply-discount-every-n-orders](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1357-apply-discount-every-n-orders) |
 <!---LeetCode Topics End-->
