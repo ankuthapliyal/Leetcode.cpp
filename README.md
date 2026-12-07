@@ -58,6 +58,7 @@
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1927-sum-game](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1927-sum-game) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -305,6 +306,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1510-stone-game-iv](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1510-stone-game-iv) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
@@ -388,6 +390,7 @@
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1927-sum-game](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2029-stone-game-ix) |
+| [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
