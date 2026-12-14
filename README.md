@@ -122,6 +122,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2029-stone-game-ix](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2029-stone-game-ix) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2256-minimum-average-difference](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2256-minimum-average-difference) |
@@ -279,6 +280,7 @@
 | [0835-image-overlap](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1301-number-of-paths-with-max-score) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -318,6 +320,7 @@
 | [1510-stone-game-iv](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1510-stone-game-iv) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [2088-count-fertile-pyramids-in-a-land](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
