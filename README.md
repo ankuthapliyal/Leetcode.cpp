@@ -121,6 +121,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1979-find-greatest-common-divisor-of-array) |
+| [1992-find-all-groups-of-farmland](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2029-stone-game-ix) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -251,6 +252,7 @@
 | [1096-brace-expansion-ii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1096-brace-expansion-ii) |
 | [1202-smallest-string-with-swaps](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2812-find-the-safest-path-in-a-grid) |
 | [3286-find-a-safe-walk-through-a-grid](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3286-find-a-safe-walk-through-a-grid) |
@@ -280,6 +282,7 @@
 | [0835-image-overlap](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0835-image-overlap) |
 | [1260-shift-2d-grid](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1260-shift-2d-grid) |
 | [1301-number-of-paths-with-max-score](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1301-number-of-paths-with-max-score) |
+| [1992-find-all-groups-of-farmland](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -340,6 +343,7 @@
 | ------- |
 | [1202-smallest-string-with-swaps](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1202-smallest-string-with-swaps) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
+| [1992-find-all-groups-of-farmland](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2492-minimum-score-of-a-path-between-two-cities](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2492-minimum-score-of-a-path-between-two-cities) |
 | [3310-remove-methods-from-project](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3310-remove-methods-from-project) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3841-palindromic-path-queries-in-a-tree) |
