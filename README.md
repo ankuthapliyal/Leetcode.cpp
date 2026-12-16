@@ -164,6 +164,7 @@
 | [3727-maximum-alternating-sum-of-squares](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3731-find-missing-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3841-palindromic-path-queries-in-a-tree](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3841-palindromic-path-queries-in-a-tree) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3875-construct-uniform-parity-array-i) |
@@ -332,6 +333,7 @@
 | [3524-find-x-value-of-array-i](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3524-find-x-value-of-array-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3620-network-recovery-pathways) |
+| [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3882-minimum-xor-path-in-a-grid) |
 ## Topological Sort
 |  |
