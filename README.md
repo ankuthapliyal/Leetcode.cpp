@@ -148,6 +148,7 @@
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 | [3471-find-the-largest-almost-missing-integer](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3471-find-the-largest-almost-missing-integer) |
 | [3483-unique-3-digit-even-numbers](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3483-unique-3-digit-even-numbers) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3501-maximize-active-section-with-trade-ii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3501-maximize-active-section-with-trade-ii) |
 | [3513-number-of-unique-xor-triplets-i](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3513-number-of-unique-xor-triplets-i) |
 | [3514-number-of-unique-xor-triplets-ii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3514-number-of-unique-xor-triplets-ii) |
@@ -331,6 +332,7 @@
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3336-find-the-number-of-subsequences-with-equal-gcd](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3336-find-the-number-of-subsequences-with-equal-gcd) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3524-find-x-value-of-array-i](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3524-find-x-value-of-array-i) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3534-path-existence-queries-in-a-graph-ii) |
 | [3620-network-recovery-pathways](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3620-network-recovery-pathways) |
@@ -399,6 +401,7 @@
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2256-minimum-average-difference](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2256-minimum-average-difference) |
 | [3312-sorted-gcd-pair-queries](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3312-sorted-gcd-pair-queries) |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3756-concatenate-non-zero-digits-and-multiply-by-sum-ii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3756-concatenate-non-zero-digits-and-multiply-by-sum-ii) |
 | [3903-smallest-stable-index-i](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3904-smallest-stable-index-ii) |
@@ -617,4 +620,8 @@
 |  |
 | ------- |
 | [2301-match-substring-after-replacement](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2301-match-substring-after-replacement) |
+## Li Chao Tree
+|  |
+| ------- |
+| [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 <!---LeetCode Topics End-->
