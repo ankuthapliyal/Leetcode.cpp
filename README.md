@@ -61,6 +61,7 @@
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1844-replace-all-digits-with-characters) |
 | [1927-sum-game](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1927-sum-game) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2213-longest-substring-of-one-repeating-character) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -120,6 +121,7 @@
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1992-find-all-groups-of-farmland) |
 | [2029-stone-game-ix](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2029-stone-game-ix) |
@@ -226,6 +228,7 @@
 | ------- |
 | [0018-4sum](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0018-4sum) |
 | [0125-valid-palindrome](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0125-valid-palindrome) |
+| [1961-check-if-string-is-a-prefix-of-array](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
 | [3302-find-the-lexicographically-smallest-valid-sequence](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3302-find-the-lexicographically-smallest-valid-sequence) |
 | [3534-path-existence-queries-in-a-graph-ii](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3534-path-existence-queries-in-a-graph-ii) |
