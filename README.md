@@ -363,6 +363,7 @@
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0002-add-two-numbers) |
+| [0319-bulb-switcher](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0319-bulb-switcher) |
 | [0486-predict-the-winner](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0486-predict-the-winner) |
 | [0628-maximum-product-of-three-numbers](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0836-rectangle-overlap) |
@@ -633,4 +634,8 @@
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/ankuthapliyal/Leetcode.cpp/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
